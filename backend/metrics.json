@@ -1,0 +1,25 @@
+{
+  "evaluation": {
+    "accuracy": 95.65,
+    "precision": 93.89,
+    "recall": 98.4,
+    "f1_score": 96.09,
+    "confusion_matrix": [
+      [
+        97,
+        8
+      ],
+      [
+        2,
+        123
+      ]
+    ],
+    "class_names": [
+      "no_plastic",
+      "plastic"
+    ],
+    "num_validation_samples": 230,
+    "num_misclassified": 10,
+    "confusion_matrix_image": "/static/curves/confusion_matrix.png"
+  }
+}
